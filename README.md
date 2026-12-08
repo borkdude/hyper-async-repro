@@ -1,6 +1,6 @@
 # hyper-async-repro
 
-An `h/async` misses a write to its cursor dep if the write lands during the first SSE render.
+An `h/async` misses a write to its cursor dep if the write lands during the full render that first watches that dep.
 
 On load the page types `an` into the search box. The page render sleeps for 1 second, so the action lands during the first SSE render.
 
