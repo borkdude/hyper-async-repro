@@ -1,0 +1,11 @@
+{:paths ["src"]
+ :aliases
+ {;; hyper main: the results stay on ""
+  :main  {:extra-deps {ai.dyal/hyper {:git/url "https://github.com/dynamic-alpha/hyper"
+                                      :git/sha "0c4a4ac43ddbcd50f9a268f9d2edad39ccfba7aa"}}}
+  ;; parent of 95a0a3b: the results switch to "an"
+  :good  {:extra-deps {ai.dyal/hyper {:git/url "https://github.com/dynamic-alpha/hyper"
+                                      :git/sha "aecb4a1d2e3d91c4776983f81928a5281cca8db0"}}}
+  ;; the fix branch
+  :fixed {:extra-deps {ai.dyal/hyper {:git/url "https://github.com/borkdude/hyper"
+                                      :git/sha "6c7076aa200671279afaac89fd69ead25af8eea3"}}}}}
